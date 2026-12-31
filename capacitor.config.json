@@ -1,0 +1,9 @@
+{
+  "appId": "in.tn.bananaleafsales",
+  "appName": "TN Banana Leaf Sales",
+  "webDir": "www",
+  "server": {
+    "url": "https://round-resonance-d09f.nathiya25032000.workers.dev",
+    "cleartext": false
+  }
+}
